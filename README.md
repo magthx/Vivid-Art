@@ -1,7 +1,42 @@
-# Vivid-Art
-Vivid Art Studio
+# Vivid Art
 
-¡Hola! Este es un proyecto de sitio web que he desarrollado como un ejemplo demostrativo. El propósito principal de este sitio es mostrar habilidades técnicas y ofrecer una demostración de cómo se pueden implementar ciertas características web. No tiene ninguna intención de suplantar ningún sitio web real o de hacer pasar información como oficial.
-¡Las contribuciones son bienvenidas! Si deseas mejorar o añadir características al proyecto, no dudes en hacer un pull request.
+Sitio web demostrativo para un estudio de tatuajes y piercings, hecho con HTML, CSS y JavaScript sin frameworks.
 
-dylanmagallon1.github.io/Vivid-Art/
+**[Ver demo](https://magthx.github.io/Vivid-Art/)**
+
+![Portada de Vivid Art](docs/captura.png)
+
+## Qué incluye
+
+- Portada con llamada a agendar cita.
+- Carrusel de tatuajes destacados con precios.
+- Sección de piercings con selector por zona (oreja, cuerpo, boca y nariz).
+- Lista de precios.
+- Página de artistas y sus especialidades.
+- Menú desplegable para pantallas pequeñas y diseño adaptable.
+
+## Ejecutarlo
+
+No necesita instalación ni compilación: clona el repositorio y abre `index.html` en el navegador.
+
+```
+git clone https://github.com/magthx/Vivid-Art.git
+```
+
+## Estructura
+
+| Archivo | Contenido |
+|---|---|
+| `index.html` | Página principal |
+| `piercing-tatuajes-artistas.html` | Página de artistas |
+| `tattoo.css` | Estilos |
+| `medias.css` | Adaptación a distintos tamaños de pantalla |
+| `index.js` | Menú, carrusel, selector de piercings y aviso de demo |
+
+Usa [SweetAlert2](https://sweetalert2.github.io/), Font Awesome y Google Fonts desde CDN.
+
+## Alcance
+
+Es una demostración: la tienda, el agendado y los enlaces de contacto no están conectados, y los textos de los artistas son de relleno.
+
+No pretende suplantar ningún negocio ni persona. Los personajes e imágenes de terceros pertenecen a sus respectivos dueños.
