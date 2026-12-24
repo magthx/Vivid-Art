@@ -1,0 +1,731 @@
+#three,
+.right-nav a {
+  border-radius: 8px;
+  transition: 0.3s ease-in-out;
+}
+#one a:hover,
+#two a:hover {
+  color: #fff;
+}
+.make-menu,
+nav {
+  z-index: 1000;
+  position: fixed;
+}
+.make-menu,
+.notright-nav,
+nav {
+  position: fixed;
+}
+.list li a:hover,
+.nav-menu li a:hover {
+  transition: 0.2s ease-in-out;
+}
+#one a:hover,
+#three,
+.make-menu,
+.redirection a,
+.redirection a:hover,
+.right-nav a {
+  transition: 0.3s ease-in-out;
+}
+#show-or-change,
+.right-nav {
+  margin-right: 30px;
+}
+#one a,
+#two a:hover,
+.gallery a {
+  background-color: #000;
+}
+.-precios p,
+.gallery i,
+.list i,
+.nav-image img,
+.notright-nav i,
+.redirection a,
+.right-nav a,
+.vivid-art-text h1 {
+  vertical-align: middle;
+}
+#main-div-menu a,
+.gallery a,
+.nav-menu li a,
+.redirection a,
+.right-nav a,
+.section6-quick-divs a,
+a,
+li,
+ul {
+  text-decoration: none;
+}
+.list li,
+.nav-menu,
+.nav-title,
+.section6-quick-divs,
+a,
+li,
+ul {
+  list-style-type: none;
+}
+.artist-section,
+.main-section,
+.section4 {
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: cover;
+}
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+html {
+  scrollbar-width: auto;
+  scroll-behavior: smooth;
+}
+.second-section,
+.section7,
+body {
+  background-color: #dfdbdb;
+}
+.this-nav,
+nav {
+  background-color: #fff;
+}
+nav {
+  width: 100%;
+}
+.this-nav {
+  align-items: center;
+  display: flex;
+  padding: 22px;
+}
+.nav-title {
+  display: flex;
+  font-family: Sofia, serif;
+}
+.nav-title li {
+  text-align: center;
+  padding: 10px;
+}
+.nav-image img {
+  margin-left: 30px;
+  width: 45px;
+}
+#two i,
+.list i {
+  margin-left: 5px;
+}
+.nav-menu {
+  display: flex;
+  opacity: 0.8;
+  flex-wrap: wrap;
+  font-family: Cambria, Cochin, Georgia, Times, "Times New Roman", serif;
+  padding: 11px;
+}
+.nav-menu li a {
+  margin: 20px;
+  color: #000;
+}
+.father-right-nav {
+  display: flex;
+  top: 25px;
+  right: 10%;
+  position: fixed;
+}
+.right-nav {
+  color: #000;
+}
+.right-nav a {
+  display: flex;
+  font-size: 17px;
+  text-align: center;
+  justify-content: center;
+  padding: 12px;
+}
+.notright-nav {
+  display: flex;
+  right: 20px;
+  top: 25px;
+}
+#equis,
+#show-or-change,
+#three,
+.make-menu {
+  display: none;
+}
+.notright-nav i {
+  text-align: center;
+  align-items: center;
+  align-content: center;
+  justify-content: center;
+  width: 15px;
+}
+#three {
+  padding: 14px;
+  background-color: #ecaf60;
+  cursor: pointer;
+}
+#one a {
+  color: #ecaf60;
+}
+#two a,
+.gallery a:hover,
+.list li a:hover,
+.redirection a:hover {
+  background-color: #ecaf60;
+}
+#two a {
+  color: #000;
+}
+#one i {
+  margin-right: 5px;
+}
+.nav-menu li a:hover {
+  color: #5f86f0;
+  border-bottom: 1.2px solid #5784ff;
+}
+.make-menu {
+  top: 89.4px;
+  background-color: #f8f7f7;
+}
+.section-text,
+.vivid-art {
+  position: absolute;
+  left: 50%;
+  transform: translate(-50%, -50%);
+}
+#main-div-menu {
+  opacity: 0.8;
+  font-size: 16px;
+  text-align: justify;
+}
+#main-div-menu a {
+  color: #000;
+}
+.list {
+  font-family: Impact, Haettenschweiler, "Arial Narrow Bold", sans-serif;
+  width: 1200px;
+}
+.list li a {
+  transition: 110ms ease-in-out;
+  padding: 10px;
+  display: block;
+}
+.list li {
+  width: 100%;
+}
+.main-section {
+  background-image: url("../assets/img/backgrounds/hero.jpg");
+  height: 120vh;
+}
+.section-text {
+  top: 90%;
+  width: 200px;
+  padding: 10px;
+  text-align: center;
+}
+.redirection a {
+  text-align: center;
+  font-size: 15px;
+  letter-spacing: 1.5px;
+  -webkit-text-stroke: 0.2px #ecaf60;
+  font-family: "Playfair Display", serif;
+  border-radius: 10px;
+  border: 2.4px solid #ecaf60;
+  padding: 10px;
+  color: #ecaf60;
+}
+.redirection a:hover {
+  color: #000;
+}
+.vivid-art {
+  width: 100%;
+  top: 70%;
+}
+.vivid-art-text h1 {
+  font-family: "Fontdiner Swanky", serif;
+  font-weight: 400;
+  font-style: normal;
+  color: #fff;
+  text-align: center;
+  justify-content: center;
+  font-size: 60px;
+  text-shadow: 1px 1px 1px;
+  -webkit-text-stroke: 0.1px #000;
+}
+.second-section-title h1,
+.second-section-title h3 {
+  font-family:
+    system-ui,
+    -apple-system,
+    BlinkMacSystemFont,
+    "Segoe UI",
+    Roboto,
+    Oxygen,
+    Ubuntu,
+    Cantarell,
+    "Open Sans",
+    "Helvetica Neue",
+    sans-serif;
+}
+.content-to-show {
+  display: none;
+  margin: 10px;
+}
+.make-menu::selection {
+  background: 0 0;
+}
+.second-section-title {
+  font-size: 18px;
+  opacity: 0.8;
+  text-align: center;
+  margin: 30px;
+}
+.second-section-title h3 {
+  margin-top: 110px;
+}
+.second-section-title h1 {
+  font-size: 42px;
+  margin-top: 10px;
+  letter-spacing: 3px;
+}
+.second-main-content {
+  display: flex;
+  justify-content: center;
+  margin: 50px;
+}
+.second-main-content p {
+  line-height: 23.5px;
+  opacity: 0.85;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  width: 750px;
+  font-size: 17px;
+  text-align: justify;
+}
+.slider-effects {
+  width: 100%;
+  overflow: hidden;
+  display: flex;
+  justify-content: center;
+  margin-top: 60px;
+  margin-bottom: 50px;
+}
+.slide img {
+  width: 65px;
+  margin: 20px 20px 60px;
+}
+.slogan-reel-text {
+  justify-content: center;
+  text-align: center;
+  margin-top: 20px;
+  margin-bottom: 60px;
+}
+.slogan-reel-text h3 {
+  font-family: "Baskervville SC", serif;
+  font-weight: 400;
+  font-style: normal;
+  color: #ecaf60;
+  font-size: 20px;
+  -webkit-text-stroke: 0.2px #ecaf60;
+  letter-spacing: 2px;
+}
+.section4-title h1,
+.third-section-not-title {
+  font-family:
+    system-ui,
+    -apple-system,
+    BlinkMacSystemFont,
+    "Segoe UI",
+    Roboto,
+    Oxygen,
+    Ubuntu,
+    Cantarell,
+    "Open Sans",
+    "Helvetica Neue",
+    sans-serif;
+}
+.vivid-logo-main-section {
+  justify-content: center;
+  text-align: center;
+}
+.vivid-logo-main-section img {
+  width: 100px;
+  margin-bottom: 20px;
+  opacity: 0.9;
+}
+.third-section {
+  padding-top: 10px;
+  background-color: #ebebeb;
+  height: 100vh;
+}
+.third-section-title {
+  letter-spacing: 5px;
+  margin-left: 60px;
+  margin-top: 60px;
+  margin-bottom: 30px;
+  opacity: 0.9;
+}
+.third-section-not-title {
+  flex-wrap: wrap;
+  display: flex;
+  letter-spacing: 4px;
+  margin-left: 70px;
+  margin-bottom: 40px;
+}
+.third-section-not-title p {
+  width: 150px;
+  flex-wrap: wrap;
+  font-size: 16px;
+  letter-spacing: 1px;
+  align-content: center;
+  margin-left: 20px;
+  text-align: center;
+  opacity: 0.85;
+  margin-right: 350px;
+}
+.third-section-image-section-div {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+#section2-image-content img,
+.third-images-div img {
+  margin: 30px 20px;
+  width: 200px;
+  text-align: center;
+  justify-content: center;
+  align-items: center;
+}
+.left-arrow-div i,
+.right-arrow-div i {
+  text-align: center;
+  justify-content: center;
+  display: flex;
+  margin-top: 120px;
+  cursor: pointer;
+}
+#section1-image-content {
+  display: flex;
+}
+#section1-image-content img::selection {
+  background-color: transparent;
+}
+#section2-image-content img::selection {
+  background-color: transparent;
+}
+.second-image-section-to-show {
+  display: none;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+.gallery {
+  text-align: center;
+  justify-content: center;
+  margin-bottom: 10px;
+  margin-top: 60px;
+}
+.gallery i,
+.section4-title h1 {
+  justify-content: center;
+  text-align: center;
+}
+.gallery a {
+  color: #ecaf60;
+  padding: 10px;
+  border-radius: 4px;
+  transition: 0.2s ease-out;
+}
+.gallery a:hover {
+  transition: 0.2s ease-in;
+  color: #000;
+}
+.gallery i {
+  margin-left: 4px;
+}
+.section4 {
+  background-color: #fff;
+  padding-bottom: 10%;
+}
+.section4-title {
+  padding-top: 1px;
+}
+.section4-title h1 {
+  font-weight: 400;
+  margin: 100px 30px 30px;
+  letter-spacing: 6px;
+}
+.section4-main-content p,
+.section5-primary-content p {
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  text-align: justify;
+  display: flex;
+}
+.section4-main-content {
+  display: flex;
+  padding-bottom: 20px;
+  justify-content: center;
+}
+.section4-main-content p {
+  font-size: 15px;
+  opacity: 0.9;
+  width: 600px;
+  margin: 30px;
+}
+.redireccionamiento-section4 {
+  text-align: center;
+  justify-content: center;
+  padding-bottom: 40px;
+}
+.redireccionamiento-section4 a {
+  text-decoration: none;
+  color: #ecaf60;
+  background-color: #000;
+  padding: 15px;
+  transition: 0.3s ease-in-out;
+  border-radius: 6px;
+}
+.redireccionamiento-section4 i {
+  vertical-align: middle;
+  margin-left: 4px;
+}
+.redireccionamiento-section4 a:hover {
+  background-color: #ecaf60;
+  color: #000;
+  transition: 0.3s ease-in-out;
+}
+.image-selection {
+  text-align: center;
+  justify-content: center;
+  background-color: #292d2e;
+}
+.section5 {
+  background-color: #252d30;
+}
+.section5-primary-content {
+  display: flex;
+  padding-bottom: 60px;
+  justify-content: center;
+}
+.just-image,
+.section6-title-container {
+  text-align: center;
+  justify-content: center;
+}
+.section5-primary-content p {
+  font-size: 16.6px;
+  width: 700px;
+  margin: 30px;
+  color: #fff;
+}
+.just-image {
+  display: flex;
+}
+.just-image img {
+  width: 60px;
+  margin-top: 75px;
+  margin-bottom: 20px;
+}
+.section6 {
+  padding-top: 20px;
+  padding-bottom: 20px;
+  background-color: #ebe8e8;
+}
+.section6-title-container {
+  margin-top: 140px;
+  margin-bottom: 100px;
+}
+.div-boca,
+.div-cuerpo,
+.div-nariz,
+.div-oreja,
+.section6-quick-divs {
+  justify-content: center;
+  text-align: center;
+}
+.section6-title-container h2 {
+  margin: 30px;
+  font-family: "Times New Roman", Times, serif;
+  font-size: 24px;
+  letter-spacing: 2px;
+}
+.section6-title-container h1 {
+  margin: 20px 30px 30px;
+  letter-spacing: 4px;
+  font-size: 32px;
+  font-family:
+    system-ui,
+    -apple-system,
+    BlinkMacSystemFont,
+    "Segoe UI",
+    Roboto,
+    Oxygen,
+    Ubuntu,
+    Cantarell,
+    "Open Sans",
+    "Helvetica Neue",
+    sans-serif;
+}
+.section6-quick-divs {
+  display: flex;
+  margin-bottom: 100px;
+  flex-wrap: wrap;
+}
+.section6-quick-divs a {
+  width: 200px;
+  flex-wrap: wrap;
+  border: 1px solid #292d2e31;
+  margin-right: 4px;
+  margin-left: 4px;
+  padding: 10px;
+  color: #000;
+}
+.div-boca img,
+.div-cuerpo img,
+.div-nariz img,
+.div-oreja img {
+  width: 350px;
+  height: 350px;
+  margin-bottom: 80px;
+}
+.precios-div {
+  justify-content: center;
+  display: flex;
+  display: flex;
+  flex-direction: column;
+  text-align: center;
+  justify-content: center;
+}
+.precios-div h1 {
+  margin-top: 120px;
+  margin-bottom: 25px;
+  font-size: 32px;
+  letter-spacing: 6px;
+  font-family: Cambria, Cochin, Georgia, Times, "Times New Roman", serif;
+}
+.section7-main-container {
+  display: flex;
+  gap: 30px;
+  background-color: #dfdbdb;
+  justify-content: center;
+}
+.-precios {
+  display: flex;
+  justify-content: center;
+  text-align: justify;
+  margin-bottom: 20px;
+}
+.-precios p {
+  margin: 30px;
+  opacity: 0.8;
+  color: #000;
+  font-size: 16px;
+  font-family: Georgia, "Times New Roman", Times, serif;
+}
+.section7-main-rec {
+  width: 525px;
+  background-color: #ffffffcb;
+  padding: 70px;
+  margin: 30px;
+  border-radius: 20px;
+  border: 1px solid #ecaf60;
+}
+.inside-main-rec li {
+  margin-top: 30px;
+}
+.inside-main-rec a {
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 18px;
+  color: #000;
+  letter-spacing: 1.1px;
+}
+.artist-section {
+  background-image: url("../assets/img/backgrounds/artists.jpg");
+  z-index: -1;
+}
+.space {
+  padding-top: 100px;
+  padding-bottom: 100px;
+}
+.artist-title-text {
+  text-align: center;
+  justify-content: center;
+  color: #fff;
+  letter-spacing: 8px;
+  font-size: 24px;
+  font-family: "Trebuchet MS", "Lucida Sans Unicode", "Lucida Grande",
+    "Lucida Sans", Arial, sans-serif;
+}
+.especialidades_artistas,
+.people-inner-text p {
+  font-family:
+    system-ui,
+    -apple-system,
+    BlinkMacSystemFont,
+    "Segoe UI",
+    Roboto,
+    Oxygen,
+    Ubuntu,
+    Cantarell,
+    "Open Sans",
+    "Helvetica Neue",
+    sans-serif;
+}
+.artist-title-text h1 {
+  margin: 20px;
+}
+.second-artist-section {
+  padding-top: 100px;
+  display: flex;
+  gap: 20px;
+  background-color: #292d2e;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+.inside_artistas_seccion2 {
+  transition: 0.3s ease-in-out;
+}
+.inside_artistas_seccion2 img {
+  border-bottom: 4px solid #f7c17b;
+  width: 450px;
+  margin: 10px 10px 20px;
+}
+.artistas_seccion2:hover {
+  transform: scale(1.01);
+  transition: 0.3s ease-in-out;
+}
+.people-inner-text {
+  margin: 10px;
+  text-align: justify;
+  width: 450px;
+}
+.people-inner-text h1 {
+  color: #f7c17b;
+}
+.people-inner-text p {
+  color: #fff;
+  opacity: 0.8;
+  font-size: 17px;
+}
+.border_div hr {
+  margin: 15px;
+  border: none;
+  border-top: 1px solid rgba(255, 255, 255, 0.267);
+}
+.artistas_especialidades_text {
+  margin: 10px;
+  color: #ecaf60;
+  flex-wrap: wrap;
+  letter-spacing: 4px;
+  font-size: 14px;
+}
+.especialidades_artistas {
+  margin: 30px;
+  color: #fff;
+  font-size: 17px;
+  letter-spacing: 1px;
+}
+.especialidades_artistas li {
+  list-style-type: disc;
+}

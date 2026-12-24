@@ -29,9 +29,10 @@ git clone https://github.com/magthx/Vivid-Art.git
 |---|---|
 | `index.html` | Página principal |
 | `piercing-tatuajes-artistas.html` | Página de artistas |
-| `tattoo.css` | Estilos |
-| `medias.css` | Adaptación a distintos tamaños de pantalla |
-| `index.js` | Menú, carrusel, selector de piercings y aviso de demo |
+| `assets/img/` | Imágenes por categoría |
+| `css/styles.css` | Estilos |
+| `css/responsive.css` | Adaptación a distintos tamaños de pantalla |
+| `js/main.js` | Menú, carrusel, selector de piercings y aviso de demo |
 
 Usa [SweetAlert2](https://sweetalert2.github.io/), Font Awesome y Google Fonts desde CDN.
 
