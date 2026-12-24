@@ -1,43 +1,47 @@
 # Vivid Art
 
-Sitio web demostrativo para un estudio de tatuajes y piercings, hecho con HTML, CSS y JavaScript sin frameworks.
+English | [Español](README.es.md) | [简体中文](README.zh-CN.md)
 
-**[Ver demo](https://magthx.github.io/Vivid-Art/)**
+A demo website for a tattoo and piercing studio, built with HTML, CSS and JavaScript without frameworks.
 
-![Portada de Vivid Art](docs/captura.png)
+**[Live demo](https://magthx.github.io/Vivid-Art/)**
 
-## Qué incluye
+![Vivid Art home page](docs/captura.png)
 
-- Portada con llamada a agendar cita.
-- Carrusel de tatuajes destacados con precios.
-- Sección de piercings con selector por zona (oreja, cuerpo, boca y nariz).
-- Lista de precios.
-- Página de artistas y sus especialidades.
-- Menú desplegable para pantallas pequeñas y diseño adaptable.
+## What's included
 
-## Ejecutarlo
+- Home page with a call to book an appointment.
+- Carousel of featured tattoos with prices.
+- Piercing section with a selector by area (ear, body, mouth and nose).
+- Price list.
+- Artists page with their specialties.
+- Drop-down menu for small screens and responsive design.
 
-No necesita instalación ni compilación: clona el repositorio y abre `index.html` en el navegador.
+The site is in Spanish.
+
+## Run it
+
+No installation or build needed: clone the repository and open `index.html` in your browser.
 
 ```
 git clone https://github.com/magthx/Vivid-Art.git
 ```
 
-## Estructura
+## Structure
 
-| Archivo | Contenido |
+| File | Contents |
 |---|---|
-| `index.html` | Página principal |
-| `piercing-tatuajes-artistas.html` | Página de artistas |
-| `assets/img/` | Imágenes por categoría |
-| `css/styles.css` | Estilos |
-| `css/responsive.css` | Adaptación a distintos tamaños de pantalla |
-| `js/main.js` | Menú, carrusel, selector de piercings y aviso de demo |
+| `index.html` | Main page |
+| `piercing-tatuajes-artistas.html` | Artists page |
+| `assets/img/` | Images by category |
+| `css/styles.css` | Styles |
+| `css/responsive.css` | Adaptation to different screen sizes |
+| `js/main.js` | Menu, carousel, piercing selector and demo notice |
 
-Usa [SweetAlert2](https://sweetalert2.github.io/), Font Awesome y Google Fonts desde CDN.
+Uses [SweetAlert2](https://sweetalert2.github.io/), Font Awesome and Google Fonts from a CDN.
 
-## Alcance
+## Scope
 
-Es una demostración: la tienda, el agendado y los enlaces de contacto no están conectados, y los textos de los artistas son de relleno.
+This is a demo: the shop, the booking and the contact links are not connected, and the artists' texts are placeholders.
 
-No pretende suplantar ningún negocio ni persona. Los personajes e imágenes de terceros pertenecen a sus respectivos dueños.
+It is not meant to impersonate any business or person. Third-party characters and images belong to their respective owners.
